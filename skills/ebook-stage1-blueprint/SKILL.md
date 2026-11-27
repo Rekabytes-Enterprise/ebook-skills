@@ -3,7 +3,7 @@ name: ebook-stage1-blueprint
 description: "Stage 1 of the Three-Stage Express Workflow: Set Up & Blueprint for a whole educational eBook. Classify supplied sources, preserve the exact approved learning outcome, recommend product type and learning-design emphasis, lock MCEDS v1, and produce the eBook Direction Brief, Whole-Book Blueprint, Visual Style Guide and Source and Assumption Register, then stop for KEEP/REVISE/HOLD. Does not draft learner-facing topics. Use when starting a new eBook, module or workbook. By Munaisyah Abdullah."
 ---
 
-# Stage 1 — Set Up & Blueprint
+# Stage 1 — Set Up & Blueprint 
 
 Source: *Developing eBooks with AI: Three-Stage Express Workflow* (Prompt 1) by Munaisyah Abdullah. © 2026 Munaisyah Abdullah, used with permission. Follow only these rules.
 
